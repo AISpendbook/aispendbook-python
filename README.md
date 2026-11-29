@@ -24,14 +24,14 @@ Requires Python 3.10 or later. The current `openai`, `anthropic` and `google-gen
 ## Install
 
 ```bash
-# Until the PyPI release, install from GitHub:
-pip install "aispendbook @ git+https://github.com/AISpendbook/aispendbook-python"
-# After the release:
-pip install aispendbook                             # core SDK, no dependencies
-pip install "aispendbook[openai,anthropic,google]"  # with the provider SDKs you use
-pip install "aispendbook[bedrock]"                  # boto3 for bedrock-runtime
-pip install "aispendbook[litellm]"                  # LiteLLM callback
+pip install git+https://github.com/AISpendbook/aispendbook-python   # core SDK, no dependencies
+pip install "aispendbook[openai,anthropic,google] @ git+https://github.com/AISpendbook/aispendbook-python"
+pip install "aispendbook[bedrock] @ git+https://github.com/AISpendbook/aispendbook-python"   # boto3
+pip install "aispendbook[litellm] @ git+https://github.com/AISpendbook/aispendbook-python"   # LiteLLM callback
 ```
+
+The SDK installs from GitHub ([AISpendbook/aispendbook-python](https://github.com/AISpendbook/aispendbook-python)).
+It is not published to PyPI yet.
 
 ## Quick start
 
@@ -392,7 +392,7 @@ const res = await fetch(`${process.env.SPENDBOOK_ENDPOINT}/api/v1/ingest/batch`,
 ```bash
 uv sync --all-extras
 uv run pytest -q
-uv build            # sdist + wheel in dist/ 
+uv build            # sdist + wheel in dist/ (publishing to PyPI is done by the owner)
 ```
 
 The tests use the real `openai`, `anthropic` and `google-genai` client classes over an httpx
