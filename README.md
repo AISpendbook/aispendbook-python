@@ -18,7 +18,7 @@ The distribution is `aispendbook`; the import name is `spendbook`. MIT licensed.
 - **Private by default.** Prompts and responses are not captured unless you turn it on, and when you
   do, built-in redaction runs first.
 
-Requires Python 3.9 or later. The current `openai`, `anthropic` and `google-genai` SDKs need Python
+Requires Python 3.10 or later. The current `openai`, `anthropic` and `google-genai` SDKs need Python
 3.10 or later.
 
 ## Install
