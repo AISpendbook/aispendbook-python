@@ -16,7 +16,7 @@ jobs:
           python-version: "3.12"
       - name: Tag matches the package version
         run: |
-          v=$(grep -m1 '^version' pyproject.toml | cut -d'"' -f2)
+          v=$(python3 -c "import re;print(re.search(r'__version__ = \"([^\"]+)\"', open('src/spendbook/_version.py').read()).group(1))")
           test "v$v" = "${GITHUB_REF_NAME}" || { echo "tag ${GITHUB_REF_NAME} != version $v"; exit 1; }
       - run: uv run --all-extras pytest -q
       - run: uv build
