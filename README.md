@@ -24,14 +24,13 @@ Requires Python 3.10 or later. The current `openai`, `anthropic` and `google-gen
 ## Install
 
 ```bash
-pip install git+https://github.com/AISpendbook/aispendbook-python   # core SDK, no dependencies
-pip install "aispendbook[openai,anthropic,google] @ git+https://github.com/AISpendbook/aispendbook-python"
-pip install "aispendbook[bedrock] @ git+https://github.com/AISpendbook/aispendbook-python"   # boto3
-pip install "aispendbook[litellm] @ git+https://github.com/AISpendbook/aispendbook-python"   # LiteLLM callback
+pip install aispendbook   # core SDK, no dependencies
+pip install "aispendbook[openai,anthropic,google]"
+pip install "aispendbook[bedrock]"   # boto3
+pip install "aispendbook[litellm]"   # LiteLLM callback
 ```
 
-The SDK installs from GitHub ([AISpendbook/aispendbook-python](https://github.com/AISpendbook/aispendbook-python)).
-It is not published to PyPI yet.
+Published on PyPI as [`aispendbook`](https://pypi.org/project/aispendbook/). Source: [AISpendbook/aispendbook-python](https://github.com/AISpendbook/aispendbook-python).
 
 ## Quick start
 
